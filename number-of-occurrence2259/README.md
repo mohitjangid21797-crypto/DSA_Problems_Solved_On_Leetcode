@@ -13,11 +13,11 @@
 
 ### 📊 Submission Statistics
 - **Language:** `java`
-- **Runtime:** `0 ms`
+- **Runtime:** `0.48s`
 - **Memory:** `N/A`
 - **Test Cases:** `2259/1 Passed`
 - **Accuracy:** `59.34%`
-- **Submission Date:** Fri, 25 Dec 2026 04:48:32 GMT
+- **Submission Date:** Fri, 25 Dec 2026 04:49:55 GMT
 
 ---
 *Auto-synced with [LeetGitSyncPro](https://synccode-pro.pages.dev/)*
